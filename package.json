@@ -1,0 +1,36 @@
+{
+  "name": "koda-b11-node2",
+  "version": "1.0.0",
+  "description": "program interaktif convert tanggal",
+  "keywords": [
+    "tanggal",
+    "convert",
+    "program"
+  ],
+  "homepage": "https://github.com/dwanprg/koda-b11-node2#readme",
+  "bugs": {
+    "url": "https://github.com/dwanprg/koda-b11-node2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dwanprg/koda-b11-node2.git"
+  },
+  "license": "ISC",
+  "author": "dwanprg",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "dependencies": {
+    "moment": "^2.31.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
+}

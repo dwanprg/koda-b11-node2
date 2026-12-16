@@ -1,4 +1,4 @@
-export function withOutMoment(dateStr) {
+export function withoutMoment(dateStr) {
   if (dateStr.length !== 10) return null;
   if (dateStr[2] !== "-" || dateStr[5] !== "-") return null;
 

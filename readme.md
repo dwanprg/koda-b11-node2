@@ -1,4 +1,4 @@
-## MINITASK
+## MINITASK JS
 
 1. Membuat program interaktif bernama "convert tanggal" untuk mengubah input tanggal 24-04-2015 menjadi 24/04/2015 menggunakan package moment dan tidak menggunakan package moment.
 2. Jika input user tidak sesuai format, maka outputkan pesan "Format tanggal salah".
